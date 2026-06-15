@@ -1,0 +1,122 @@
+================================================================================
+           FIYAT ANALİZ - İKİNCİ EL DONANIM KARŞILAŞTIRMASI
+                        KURULUM VE ÇALIŞTIRMA TALİMATI
+================================================================================
+
+📋 GEREKSİNİMLER
+================================================================================
+1. Node.js (v18+) - https://nodejs.org/
+2. npm (Node.js ile birlikte gelir)
+
+Node.js'i kurup kurmadığını kontrol et:
+  - Komut Satırı (CMD) veya PowerShell aç
+  - Şunu yaz: node --version
+  - Eğer versiyon numarası çıkarsa tamam!
+
+================================================================================
+⚙️ KURULUM ADIMLARI
+================================================================================
+
+1. DOSYALARI KONTROL ET
+   - Fiyat klasörü içinde şu dosyalar olmalı:
+     ✓ package.json
+     ✓ server.js
+     ✓ index.html
+     ✓ .env
+     ✓ logo.jpg
+
+2. BAĞIMLILIKLARI YÜKLİ
+   - Komut Satırı (CMD) veya PowerShell aç
+   - Fiyat klasörüne git:
+     cd C:\Users\USER\Desktop\Fiyat
+   
+   - Bağımlılıkları yükle:
+     npm install
+   
+   (Bu biraz zaman alabilir, ilk kurulumda ~200 MB indirecek)
+
+3. .gitignore OLUŞTUR (opsiyonel)
+   - Fiyat klasörüne sağ tıkla → Yeni Dosya
+   - Dosya adı: .gitignore
+   - İçeriği:
+     node_modules/
+     .env
+
+================================================================================
+🚀 ÇALIŞTIRMA
+================================================================================
+
+1. SUNUCUYU BAŞLAT
+   - CMD/PowerShell'de (Fiyat klasöründeyken):
+     node server.js
+   
+   - Şunu göreceksin:
+     =======================================================
+      Sarı Site Fiyat Analizörü Sunucusu Hazır!
+      Adres: http://localhost:3000
+      Test sorgusu: http://localhost:3000/api/price?model=RTX+4060
+     =======================================================
+
+2. TARAYICI'DA AÇ
+   - Tarayıcı aç (Chrome, Firefox, Edge vb.)
+   - Adres çubuğuna yaz: http://localhost:3000
+   - Enter'a bas
+
+3. KULLAN
+   - GPU modeli gir (örn: RTX 4070)
+   - İkinci el fiyatı gir (örn: 15000)
+   - "Analiz Et" butonuna tıkla
+   - Fiyat karşılaştırmasını göreceksin
+   - "ÖLÇ" butonuna tıklayarak domalma metresini ölç
+
+================================================================================
+⛔ KAPATMA
+================================================================================
+
+Sunucuyu kapatmak için:
+- CMD/PowerShell penceresinde Ctrl + C tuşlarına bas
+- "Terminate batch job (Y/N)?" yazarsa Y yazıp Enter'a bas
+
+================================================================================
+🐛 SORUN GIDERME
+================================================================================
+
+❌ "Port 3000 already in use" hatası
+   → Başka bir program 3000 portunu kullanıyor
+   → Çözüm: server.js'i Ctrl + C ile kapat ve tekrar başlat
+
+❌ "npm: dosya bulunamadı" hatası
+   → Node.js doğru kurulmamış
+   → Çözüm: https://nodejs.org/ adresinden Node.js'i kur
+
+❌ Sayfada "Cannot GET /" yazıyor
+   → Tarayıcıda http://localhost:3000 yazıp Enter'a bas
+   → Port doğru şekilde açılmış demektir
+
+❌ "Fiyat alınamadı" hatası
+   → Akakçe sitesi engelleme yapmış olabilir
+   → Çözüm: Model adını düzgün yazıp tekrar dene
+   → Örn: "RTX 4070" (doğru) vs "rtx4070" (yanlış)
+
+================================================================================
+💡 İPUÇLARI
+================================================================================
+
+✓ Sunucu çalışırken sayfayı refresh etmen sorun olmaz
+✓ Farklı modeller ile denemeler yapabilirsin
+✓ Gemini API key .env'ye eklemek istersin, Gemini AI'den key alıp:
+  GEMINI_API_KEY=your_key_here
+  yazabilirsin (opsiyonel)
+
+================================================================================
+📞 ILETIŞIM / YARDIM
+================================================================================
+
+Sorun yaşarsan:
+- Cmd/PowerShell hatasını tam oku
+- Dosyaları kontrol et
+- Sunucuyu kapat (Ctrl + C) ve tekrar başlat
+
+================================================================================
+BAŞARILI KURULUMLAR! 🎉
+================================================================================
