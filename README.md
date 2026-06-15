@@ -1,5 +1,5 @@
-# 🔥 Sarı Site Fiyat Analizörü v2.0 - Neural Edition
-
+# 🔥 Sarı Site Fiyat Analizörü v2.0 - Neural Edition 
+mamievet06
 ![Version](https://img.shields.io/badge/version-2.0-yellow)
 ![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
@@ -201,6 +201,6 @@ Sorular için issue aç veya pull request gönder.
   
 **⚡ 2026 Neural Edition ile güçlendirilmiştir ⚡**
 
-Made with 🔥 by AI-Powered Design
+Made with 🔥 by mamievet06
 
 </div>
